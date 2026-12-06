@@ -26,7 +26,7 @@ public class Rectangle {
   }
 
   /**
-   * Scales the rectangle
+   * Scales the rectangle.
    *
    * @param factor the factor by which the rectangle's dimensions are multiplied
    */
@@ -37,6 +37,7 @@ public class Rectangle {
 
   /**
    * Returns whether this rectangle has a larger area than another.
+   *
    * @param other the rectangle to compare against
    * @return true iff this rectangle's area is greater than other's area
    */
